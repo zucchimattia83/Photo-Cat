@@ -1,0 +1,59 @@
+﻿LICENZA D'USO - PHOTO-CAT 1.1 PROFESSIONAL
+
+Titolare del software: Zucchi Mattia (marchio CheshireCreations)
+Contatto: mazephotoit@gmail.com
+
+1. OGGETTO E ACCETTAZIONE
+La presente licenza regola l'uso del software Photo-Cat, versione 1.1 Professional, di seguito "il Software". Installando o utilizzando il Software accetti i termini di questa licenza. Se non li accetti, non installare il Software.
+
+2. CONCESSIONE
+Il titolare ti concede una licenza non esclusiva, non trasferibile e perpetua (salvo risoluzione ai sensi del punto 9) per installare e utilizzare il Software su computer di tua proprietà o nella tua disponibilità, sia per uso personale sia per uso professionale e commerciale.
+La licenza è gratuita. Puoi installare il Software su quanti computer vuoi e farlo usare alle persone che lavorano con te (per esempio in uno studio, in un'agenzia o in un'azienda).
+Il Software non richiede registrazione, attivazione o chiavi di licenza e non verifica la licenza via rete: questo non modifica i termini di questa licenza.
+
+3. GRATUITÀ, USO COMMERCIALE E DONAZIONI
+Il Software è distribuito in forma gratuita: non è dovuto alcun pagamento per usarlo, neppure per l'uso commerciale e professionale, che è consentito. Puoi usare il Software, per esempio, per catalogare, ricercare, modificare ed esportare fotografie per clienti, per la tua attività di fotografo o di grafico, in uno studio o in un'azienda. Non devi citare Photo-Cat sui tuoi lavori.
+Se vuoi dimostrare il tuo apprezzamento puoi fare una donazione volontaria (paypal.me/MazePhoto). La donazione non è un corrispettivo: non dà diritto a garanzie, assistenza, aggiornamenti o condizioni diverse, e non è mai obbligatoria.
+Le fotografie, i video e gli altri file che crei con il Software restano tuoi (o dei rispettivi titolari dei diritti). Il titolare del Software non rivendica alcun diritto su di essi.
+
+4. RESTRIZIONI
+Non è consentito:
+a) vendere, noleggiare, concedere in sublicenza, cedere a terzi o distribuire il Software o sue parti, anche modificate e anche gratuitamente, senza il consenso scritto del titolare, né metterlo a disposizione di terzi tramite rete come servizio;
+b) rimuovere o alterare le indicazioni di copyright, di titolarità e di marchio;
+c) decompilare o estrarre il codice del Software, salvo nei limiti in cui la legge lo consenta espressamente e salvo quanto previsto dal punto 5 per le componenti di terze parti;
+d) usare il Software per attività illecite o per violare diritti di terzi;
+e) usare i nomi "Photo-Cat" e "CheshireCreations" in modo da far credere che un tuo prodotto o servizio sia del titolare o da lui approvato.
+
+5. COMPONENTI DI TERZE PARTI E SOFTWARE LIBERO
+Il Software include componenti di terze parti, tra cui PySide6 e Qt, FFmpeg, OpenCV, Pillow, NumPy, ONNX Runtime, tokenizers, PyYAML e Python. Ciascuna componente resta soggetta alla propria licenza, indicata nel file NOTE_LICENZE_TERZE_PARTI.txt e riportata per intero nel file LICENZE_TERZE_PARTI_TESTI_COMPLETI.txt, che fanno parte integrante di questa licenza.
+Nulla in questa licenza limita i diritti che quelle licenze ti riconoscono. In particolare, le librerie concesse con licenza LGPL (come PySide6/Qt e FFmpeg) restano distribuite come file separati nella cartella di installazione: puoi sostituirle con versioni modificate compatibili, e puoi analizzare il Software, anche con tecniche di reverse engineering, nella misura necessaria a verificare e correggere tali modifiche.
+
+6. FILE E DATI DELL'UTENTE
+Il Software opera sui file presenti sul tuo computer. Alcune funzioni modificano, rinominano, spostano o eliminano i file reali, come descritto nel file DISCLAIMER. L'utente è responsabile dell'uso di tali funzioni e dei risultati, e di mantenere copie di sicurezza delle proprie fotografie.
+Dichiari di avere il diritto di trattare le fotografie che cataloghi e modifichi con il Software. Restano tue le responsabilità verso i tuoi clienti e verso le persone ritratte, per esempio in materia di diritto d'autore, diritto all'immagine e protezione dei dati personali. Il Software non invia le tue fotografie a nessuno: vedi l'informativa sulla privacy.
+
+7. MODELLO DI RICONOSCIMENTO IMMAGINI
+La funzione dei tag automatici usa un modello di terze parti che non fa parte del Software: viene scaricato, su tua richiesta, da un servizio esterno (Hugging Face) e resta soggetto alle condizioni indicate in NOTE_LICENZE_TERZE_PARTI.txt. I tag proposti sono suggerimenti da verificare.
+
+8. GARANZIA E RESPONSABILITÀ
+Il Software è fornito "così com'è", senza garanzie di alcun tipo, esplicite o implicite, incluse quelle di commerciabilità, idoneità a uno scopo particolare e assenza di errori. Nei limiti consentiti dalla legge, il titolare non risponde di danni diretti o indiretti, perdita di dati o di file, mancati guadagni, perdita di clienti o altri pregiudizi derivanti dall'uso o dall'impossibilità di usare il Software.
+Poiché il Software è concesso gratuitamente, per l'uso professionale la responsabilità complessiva del titolare è esclusa, nei limiti consentiti dalla legge. L'esclusione non si applica in caso di dolo o colpa grave.
+Restano fermi i diritti che la legge riconosce al consumatore e che non possono essere esclusi.
+
+9. DURATA E RISOLUZIONE
+La licenza dura senza limiti di tempo. Termina automaticamente in caso di violazione del punto 4. In tal caso devi cessare l'uso del Software e disinstallarlo. Le restrizioni del punto 4 e le limitazioni del punto 8 restano valide dopo la risoluzione.
+
+10. VERSIONI, AGGIORNAMENTI E ASSISTENZA
+Il titolare non è obbligato a rilasciare aggiornamenti o a fornire assistenza. Puoi scrivere al contatto indicato sopra, senza tempi di risposta garantiti. Le versioni future possono essere soggette a condizioni diverse; la presente licenza resta valida per la versione 1.1 Professional.
+La versione precedente 1.0 Freeware resta regolata dalla propria licenza (uso gratuito non commerciale). Questa licenza non la modifica.
+
+11. MARCHI
+"Photo-Cat" e "CheshireCreations" sono nomi e marchi del titolare. I nomi di pellicole e di marchi di terzi citati nel Software (per esempio Kodak, Fujifilm, Ilford) appartengono ai rispettivi titolari e sono usati solo per indicare l'ispirazione del look riprodotto. Il Software non è affiliato a quei titolari né approvato da loro.
+
+12. LEGGE APPLICABILE E FORO
+La presente licenza è regolata dalla legge italiana. Per eventuali controversie è competente il foro del luogo di residenza o domicilio dell'utente, se consumatore, ai sensi del Codice del consumo. Negli altri casi è competente il foro di Verona.
+
+13. ACCORDO COMPLETO E LINGUA
+La presente licenza, insieme al file DISCLAIMER, all'informativa sulla privacy e alle note sulle componenti di terze parti, costituisce l'accordo completo tra le parti sull'uso del Software. Se questa licenza è tradotta in altre lingue, in caso di divergenza prevale il testo italiano.
+
+Data di aggiornamento: dicembre 2026 (versione 1.1 Professional)
