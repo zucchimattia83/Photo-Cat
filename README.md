@@ -4,6 +4,8 @@
 
 [**Download the latest version / Scarica l'ultima versione**](https://github.com/zucchimattia83/Photo-Cat/releases/latest)
 
+User manual (PDF) / Manuale d'uso (PDF): [English](https://github.com/zucchimattia83/Photo-Cat/releases/download/v1.1/Photo-Cat_1.1_User_Manual_EN.pdf) · [Italiano](https://github.com/zucchimattia83/Photo-Cat/releases/download/v1.1/Photo-Cat_1.1_Manuale_IT.pdf)
+
 ![Photo-Cat main window](screenshots/01_finestra-principale_en.png)
 
 ## English
@@ -33,6 +35,7 @@ Version 1.1 adds queued edits with preview: rotate, flip, crop to the aspect rat
 - Download `PhotoCat_1.1_Setup.exe` from the [Releases page](https://github.com/zucchimattia83/Photo-Cat/releases/latest) and run it. If Windows SmartScreen shows a warning (it can happen with programs that are not digitally signed), click "More info" and then "Run anyway".
 - Photo-Cat needs the internet only the first time you use "Generate tags with AI" (to download the model). Everything else works offline.
 - Supported formats: JPEG, PNG, BMP, TIFF.
+- The full [user manual (PDF)](https://github.com/zucchimattia83/Photo-Cat/releases/download/v1.1/Photo-Cat_1.1_User_Manual_EN.pdf) can be read before downloading; it is also installed with the program.
 
 ### License
 
@@ -60,6 +63,7 @@ La versione 1.1 aggiunge le modifiche in coda con anteprima: ruota, rifletti, ri
 - Scarica `PhotoCat_1.1_Setup.exe` dalla [pagina Releases](https://github.com/zucchimattia83/Photo-Cat/releases/latest) ed eseguilo. Se Windows SmartScreen mostra un avviso (può succedere con i programmi non firmati digitalmente), clicca "Ulteriori informazioni" e poi "Esegui comunque".
 - Photo-Cat ha bisogno di internet solo la prima volta che usi "Genera tag con IA" (per scaricare il modello). Il resto funziona offline.
 - Formati supportati: JPEG, PNG, BMP, TIFF.
+- Il [manuale d'uso completo (PDF)](https://github.com/zucchimattia83/Photo-Cat/releases/download/v1.1/Photo-Cat_1.1_Manuale_IT.pdf) si può leggere prima di scaricare; viene installato anche insieme al programma.
 
 ### Licenza
 
